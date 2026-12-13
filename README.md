@@ -18,6 +18,7 @@ For mods running inside existing games, start with **Supply Watch** for RimWorld
 
 | Project | Status | What to inspect |
 | --- | --- | --- |
+| [Habitat Forge](https://github.com/TheRevda/habitat-forge) | Terrain toolkit + offline 3D demo | [Download](https://github.com/TheRevda/habitat-forge/releases/tag/v0.1.0) · [Exports and scale](https://github.com/TheRevda/habitat-forge/blob/main/docs/exports.md) |
 | [Supply Watch](https://github.com/TheRevda/rimworld-supply-watch) | Installable RimWorld 1.6 mod | [Download](https://github.com/TheRevda/rimworld-supply-watch/releases/tag/v0.2.0) · [In-game validation](https://github.com/TheRevda/rimworld-supply-watch/blob/main/docs/validation.md) |
 | [Trail Ledger](https://github.com/TheRevda/pz-trail-ledger) | Native Project Zomboid 42.22.2 mod | [Download](https://github.com/TheRevda/pz-trail-ledger/releases/tag/v0.1.0) · [Native inventory checks](https://github.com/TheRevda/pz-trail-ledger/blob/main/docs/validation.md) |
 | [Roads and Reserves](https://github.com/TheRevda/ck3-roads-and-reserves) | Native CK3 1.21 decision/event mod | [Download](https://github.com/TheRevda/ck3-roads-and-reserves/releases/tag/v0.1.0) · [Native script checks](https://github.com/TheRevda/ck3-roads-and-reserves/blob/main/docs/validation.md) |
@@ -28,6 +29,14 @@ For mods running inside existing games, start with **Supply Watch** for RimWorld
 | [Playtest Ledger](https://github.com/TheRevda/playtest-ledger) | Working local tool | SQL metrics, fictional sample report, and sample-size limits |
 | [Spatial Query Lab](https://github.com/TheRevda/spatial-query-lab) | C++ experiment | Reference comparisons and benchmark assumptions |
 | [Effect Stack](https://github.com/TheRevda/effect-stack) | C++ experiment | Explicit stacking and expiration contracts |
+
+### [Habitat Forge](https://github.com/TheRevda/habitat-forge)
+
+A **C++17 / Python / SQLite** environment-authoring toolkit with seeded marsh and highland terrain, thermal erosion, habitat placement constraints, and an offline WebGL2 inspector. It exports 16-bit heightmaps, centimeter-scale OBJ meshes, placement JSON, and checksum manifests, while recording build configuration and artifacts in SQLite.
+
+[![Generated terrain in the actual Habitat Forge browser preview](https://raw.githubusercontent.com/TheRevda/habitat-forge/main/docs/images/preview.png)](https://github.com/TheRevda/habitat-forge)
+
+Seven native contracts and eight integration tests run on Windows and Linux. The demo includes two prebuilt terrains and a Windows executable for generating more. Heightmap encoding and geometry are tested; in-engine Unreal Landscape import remains unverified. [Download](https://github.com/TheRevda/habitat-forge/releases/tag/v0.1.0) · [Design notes](https://github.com/TheRevda/habitat-forge/blob/main/docs/design.md)
 
 ### [Supply Watch](https://github.com/TheRevda/rimworld-supply-watch)
 
