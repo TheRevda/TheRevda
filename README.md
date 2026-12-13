@@ -21,7 +21,7 @@ For mods running inside existing games, start with **Supply Watch** for RimWorld
 | [Supply Watch](https://github.com/TheRevda/rimworld-supply-watch) | Installable RimWorld 1.6 mod | [Download](https://github.com/TheRevda/rimworld-supply-watch/releases/tag/v0.2.0) · [In-game validation](https://github.com/TheRevda/rimworld-supply-watch/blob/main/docs/validation.md) |
 | [Trail Ledger](https://github.com/TheRevda/pz-trail-ledger) | Native Project Zomboid 42.22.2 mod | [Download](https://github.com/TheRevda/pz-trail-ledger/releases/tag/v0.1.0) · [Native inventory checks](https://github.com/TheRevda/pz-trail-ledger/blob/main/docs/validation.md) |
 | [Roads and Reserves](https://github.com/TheRevda/ck3-roads-and-reserves) | Native CK3 1.21 decision/event mod | [Download](https://github.com/TheRevda/ck3-roads-and-reserves/releases/tag/v0.1.0) · [Native script checks](https://github.com/TheRevda/ck3-roads-and-reserves/blob/main/docs/validation.md) |
-| [Fenrunner Creature Pack](https://github.com/TheRevda/fenrunner-creature-pack) | Original content + Windows showcase | [Source/downloads](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.1.0) · [Import workflow](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/workflow.md) |
+| [Fenrunner Creature Pack](https://github.com/TheRevda/fenrunner-creature-pack) | Original content + Windows showcase | [Source/downloads](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.2.0) · [Import workflow](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/workflow.md) |
 | [Creature Combat Sandbox](https://github.com/TheRevda/creature-combat-sandbox) | Playable Windows preview 0.2.0 | [Download](https://github.com/TheRevda/creature-combat-sandbox/releases/tag/v0.2.0) · [Development breakdown](https://github.com/TheRevda/creature-combat-sandbox/blob/main/docs/development.md) |
 | [Mod Workbench](https://github.com/TheRevda/mod-workbench) | Working local tool | Validation → SQLite revisions → C++ simulation |
 | [Mod Packager](https://github.com/TheRevda/mod-packager) | Working local tool | Dependency checks and repeatable archives |
@@ -55,11 +55,13 @@ A **Crusader Kings III 1.21** decision and event chain with three spending choic
 
 ### [Fenrunner Creature Pack](https://github.com/TheRevda/fenrunner-creature-pack)
 
-An original **Blender / Unreal** creature pack with a 2,400-triangle UV-unwrapped mesh, a 22-bone deform rig, Idle/Walk/Run/Bite animations and two material palettes. It includes editable source, FBX exports, Blueprint subclasses, configurable ability data assets and an interactive Windows showcase. Blender round-trip validation, 17 packaged Unreal assertions and portable asset checks document what works and what remains unfinished.
+An original **Blender / Unreal** amphibian predator with a 34,640-triangle mesh, muscular connected body, splayed digits, articulated jaw and original 2048px PBR skin maps. The editable source includes a 22-bone deform rig, four clips, two palettes and a speed-driven locomotion blend space. Version 0.2.0 adds a playable marsh expedition: scent three food caches, gather them and return to the nest while managing stamina and evading a telegraphed hazard.
 
-[![Original Fenrunner studio render from the included Blender source](https://raw.githubusercontent.com/TheRevda/fenrunner-creature-pack/main/docs/images/fenrunner-marsh.png)](https://github.com/TheRevda/fenrunner-creature-pack)
+[![Upgraded Fenrunner amphibian model rendered from the included Blender source](https://raw.githubusercontent.com/TheRevda/fenrunner-creature-pack/main/docs/images/fenrunner-marsh.png)](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.2.0)
 
-This demonstrates a creature-content workflow relevant to modding; it is an independent Unreal example. [Try the showcase or inspect the source pack](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.1.0).
+[Watch the model turntable](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-ModelReview.mp4) · [Watch recorded gameplay](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-Gameplay.mp4) · [Download Windows preview and source](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.2.0)
+
+The gameplay video comes from the packaged build at 720p / 30 fps and labels its automated demo inputs. Thirty-five packaged Unreal assertions and seven portable checks pass. This independent creature-content project includes its [validation record and remaining limits](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/validation.md).
 
 ### [Creature Combat Sandbox](https://github.com/TheRevda/creature-combat-sandbox)
 
