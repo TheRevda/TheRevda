@@ -22,7 +22,7 @@ For mods running inside existing games, start with **Supply Watch** for RimWorld
 | [Supply Watch](https://github.com/TheRevda/rimworld-supply-watch) | Installable RimWorld 1.6 mod | [Download](https://github.com/TheRevda/rimworld-supply-watch/releases/tag/v0.2.0) · [In-game validation](https://github.com/TheRevda/rimworld-supply-watch/blob/main/docs/validation.md) |
 | [Trail Ledger](https://github.com/TheRevda/pz-trail-ledger) | Native Project Zomboid 42.22.2 mod | [Download](https://github.com/TheRevda/pz-trail-ledger/releases/tag/v0.1.0) · [Native inventory checks](https://github.com/TheRevda/pz-trail-ledger/blob/main/docs/validation.md) |
 | [Roads and Reserves](https://github.com/TheRevda/ck3-roads-and-reserves) | Native CK3 1.21 decision/event mod | [Download](https://github.com/TheRevda/ck3-roads-and-reserves/releases/tag/v0.1.0) · [Native script checks](https://github.com/TheRevda/ck3-roads-and-reserves/blob/main/docs/validation.md) |
-| [Fenrunner Creature Pack](https://github.com/TheRevda/fenrunner-creature-pack) | Original content + Windows showcase | [Source/downloads](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.3.0) · [Import workflow](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/workflow.md) |
+| [Fenrunner Creature Pack](https://github.com/TheRevda/fenrunner-creature-pack) | Original content + Windows showcase | [Source/downloads](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.4.0) · [Import workflow](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/workflow.md) |
 | [Creature Combat Sandbox](https://github.com/TheRevda/creature-combat-sandbox) | Playable Windows preview 0.2.0 | [Download](https://github.com/TheRevda/creature-combat-sandbox/releases/tag/v0.2.0) · [Development breakdown](https://github.com/TheRevda/creature-combat-sandbox/blob/main/docs/development.md) |
 | [Mod Workbench](https://github.com/TheRevda/mod-workbench) | Working local tool | Validation → SQLite revisions → C++ simulation |
 | [Mod Packager](https://github.com/TheRevda/mod-packager) | Working local tool | Dependency checks and repeatable archives |
@@ -66,11 +66,15 @@ A **Crusader Kings III 1.21** decision and event chain with three spending choic
 
 An original **Blender / Unreal** creature project with two distinct models: a 34,712-triangle amphibian and **Mireclaw**, a 25,632-triangle six-legged arthropod with its own 19-bone rig and pincer/death animations. Version 0.3.0 adds planted stance/swing locomotion, webbed digits, softer skin coloration and an actual enemy that patrols, detects, pursues, searches, attacks and can be defeated.
 
-[![Fenrunner amphibian rendered from the editable Blender source](https://raw.githubusercontent.com/TheRevda/fenrunner-creature-pack/main/docs/images/fenrunner-marsh.png)](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.3.0)
+[![Fenrunner amphibian rendered from the editable Blender source](https://raw.githubusercontent.com/TheRevda/fenrunner-creature-pack/main/docs/images/fenrunner-marsh.png)](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.4.0)
 
-[Watch the new walk/run animations](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-AnimationReview.mp4) · [Watch the recorded AI encounter](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-AIEncounter.mp4) · [Inspect Mireclaw's model](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/images/mireclaw.png) · [Download Windows preview and source](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.3.0)
+[Watch the new walk/run animations](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-AnimationReview.mp4) · [Watch the recorded AI encounter](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/videos/Fenrunner-AIEncounter.mp4) · [Inspect Mireclaw's model](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/images/mireclaw.png) · [Download Windows preview and source](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.4.0)
 
 The encounter video comes from the packaged build at 720p / 30 fps and labels its automated player inputs; the enemy runs its autonomous C++ AI. Fifty-two native assertions and ten portable checks pass. The [validation record](https://github.com/TheRevda/fenrunner-creature-pack/blob/main/docs/validation.md) documents independent FBX contact checks, collision steering and remaining prototype limits.
+
+Version 0.4 adds an **illustrated skill selector**, two active slots, two passive traits, three cosmetic skins with live preview, and a local saved loadout. Skill images are original AI-generated illustrations with prompts and provenance included. Actual UI checks verified selection, cancel and restoring the build after restarting the game.
+
+[![Actual packaged illustrated loadout screen and Slate Rain skin preview](https://raw.githubusercontent.com/TheRevda/fenrunner-creature-pack/main/docs/images/nest-adaptations.png)](https://github.com/TheRevda/fenrunner-creature-pack/releases/tag/v0.4.0)
 
 ### [Creature Combat Sandbox](https://github.com/TheRevda/creature-combat-sandbox)
 
